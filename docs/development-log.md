@@ -20,3 +20,9 @@ A bounded local task improved how readers find recorded review context. Local ch
 ## 2026-11-19 — A direct water-safety question reaches prepared guidance
 
 A new offline search candidate now maps the direct question “How long should I boil water?” to existing prepared emergency-water material, where the uncertainty and instruction to check current issuing-authority guidance remain visible. Local integrity and focused regression checks passed; browser evaluation and formal acceptance remain open. No live data or external source checks were used.
+
+<!-- showcase-update:offline-safe-water-query-browser-2026-11-19 -->
+
+## 2026-11-19 — An offline browser check confirms clearer water-safety search results
+
+In a local offline browser check, the direct boiling-water question produced the same three prepared references as the existing boiling-steps search. An unrelated query returned no results, the prepared/not-live/contested caveats remained visible, and no external requests occurred. This is candidate-level local evidence; formal acceptance and live-source validation remain open.
