@@ -4,7 +4,7 @@
 
 <!-- curated-status:start -->
 
-**Latest verified local update:** An offline search candidate now routes a direct water question to existing prepared guidance; local checks passed, while browser evaluation and formal acceptance remain open.
+**Latest verified local update:** The water-safety search candidate now has offline browser evidence alongside package and focused regression checks; formal acceptance remains open.
 
 <!-- curated-status:end -->
 
