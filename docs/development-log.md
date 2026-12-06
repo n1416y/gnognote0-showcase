@@ -26,3 +26,9 @@ A new offline search candidate now maps the direct question “How long should I
 ## 2026-11-19 — An offline browser check confirms clearer water-safety search results
 
 In a local offline browser check, the direct boiling-water question produced the same three prepared references as the existing boiling-steps search. An unrelated query returned no results, the prepared/not-live/contested caveats remained visible, and no external requests occurred. This is candidate-level local evidence; formal acceptance and live-source validation remain open.
+
+<!-- showcase-update:offline-filter-guidance-currentness-recheck-2026-12-05 -->
+
+## 2026-12-05 — A currentness recheck confirmed conflicting filter guidance
+
+A local review of two public CDC publications found differing pore-size recommendations for portable water filters. The offline candidate and its existing caution were left unchanged; this date-only check did not resolve which guidance governs or establish formal acceptance.
